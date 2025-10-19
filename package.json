@@ -1,0 +1,8 @@
+{
+  "scripts": {
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "cowsay": "^1.6.0"
+  }
+}
